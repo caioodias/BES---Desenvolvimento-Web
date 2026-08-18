@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.parallax {
+  height: 100vh;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.p1 { background-image: url('https://upload.wikimedia.org/wikipedia/commons/4/47/Vila_Belmiro_pre-match_Santos_vs_Gr%C3%AAmio_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'); }
+.p2 { background-image: url('https://upload.wikimedia.org/wikipedia/commons/f/f3/Patinhas_esteve_aqui_-_Vila_Belmiro_7_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'); }
+.p3 { background-image: url('https://upload.wikimedia.org/wikipedia/commons/9/9a/Torcida_do_Santos_na_Vila_Belmiro_%2844677813632%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'); }
+.p4 { background-image: url('https://upload.wikimedia.org/wikipedia/commons/e/ed/Lance_de_Santos_3_x_2_S%C3%A3o_Paulo%2C_partida_v%C3%A1lida_pelo_Brasileir%C3%A3o_2017%2C_disputada_na_Vila_Belmiro_%2835660138772%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'); }
+.p5 { background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/39/Santos_x_Remo_-_02-04-2026_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'); }
+.p6 { background-image: url('https://upload.wikimedia.org/wikipedia/commons/6/6b/Copa_Libertadores_de_America_2011_Santos_-_Pe%C3%B1arol.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original'); }
+
+.caption {
+  background: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 80%;
+  border: 1px solid #fff;
+}
+
+.caption h2 { margin-bottom: 10px; }
+
+.caption a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #000;
+  background: #fff;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.caption a:hover {
+  background: #000;
+  color: #fff;
+}
+
+footer {
+  background: #000;
+  padding: 30px;
+  text-align: center;
+  border-top: 2px solid #fff;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-links a:hover { color: #fff; }
